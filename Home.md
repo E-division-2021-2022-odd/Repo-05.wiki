@@ -1,7 +1,7 @@
 # COURSE PROJECT - LAUNCHING MACHINE 
 ## TEAM INFORMATION 
 
-| Serial no. | Name of the student | Student Registration Number (SRN) | Email ID | Roll no. |
+| Serial no. | Name of the members | Student Registration Number (SRN) | Email ID | Roll no. |
 | ---------- | ------------------- | --------------------------------- | -------- | -------- |
 | 01. | Aryan Kamadolli | 01FE21BME120 | 01fe21bme120@kletech.ac.in | 529 |
 | 02. | Amreentaj Mullanavar | 01FE21BBT041 | 01fe21bbt041@kletech.ac.in | 548 |
