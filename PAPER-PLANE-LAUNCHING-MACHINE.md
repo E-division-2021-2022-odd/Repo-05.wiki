@@ -1,4 +1,3 @@
-# LAUNCHING MACHINE
 ## PAPER PLANE LAUNCHING MACHINE
 
 |Sl No|Components|Mechanism|Links|
