@@ -1,4 +1,3 @@
-## CROSSBOW(ARROW'S LAUNCHER)
 
 |SI.NO|Components or Parts used|Mechanism/working principle identified|Link|
 |-----|------------------------|--------------------------------------|----|
