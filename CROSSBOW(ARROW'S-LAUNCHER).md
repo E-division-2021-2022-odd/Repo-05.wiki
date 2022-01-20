@@ -21,3 +21,14 @@
 
 ![Modern Crossbow](https://media.takealot.com/covers_tsins/46504388/46504388-2-zoom.jpg) 
 ![Parts of Crossbow(Assembley)](https://ke-courses-production.s3.amazonaws.com/asset_files/production/56/attachments/original/crossbow_parts_recurve.jpg?1477497104)
+**|References|**
+
+(1.) "The Royal Engineers". The Royal Engineers Journal. The Institution of Royal Engineers. 39: 79. 1925. 
+
+(2.) Robert Hardy (1992). "Longbow: A Social and Military History". Lyons & Burford. ISBN 1-85260-412-3, p. 75
+
+(3.) Stanley M. Burstein, Walter Donlan, Sarah B. Pomeroy, and Jennifer Tolbert Roberts (1999). Ancient Greece: A Political, Social, and Cultural History. Oxford University Press. ISBN 0-19-509742-4, p. 366
+
+(4.)Eric William Marsden: Greek and Roman Artillery: Historical Development, The Clarendon Press, Oxford 1969, ISBN 978-0-19-814268-3, p. 60.
+
+
