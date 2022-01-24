@@ -73,21 +73,3 @@
 (4.)Eric William Marsden: Greek and Roman Artillery: Historical Development, The Clarendon Press, Oxford 1969, ISBN 978-0-19-814268-3, p. 60.
 
 ## CATAPULT(LAUNCHER)
-| SL.No | Components | Mechanism | Links |
-| ----- | ---------- | --------- | ----- |
-|5| 10ft length of 2" PVC pipe |Wheel powered winners | https://youtu.be/43UVNi1CgFs |
-|| Heavy duty bungee cord | The tennis ball launcher machines operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier | https://youtu.be/1ymscuq3jUA |
-|| PVC pipe,straight couplers |An electric motor powered hopper is used to channel balls into the landing area | https://youtu.be/408YRZQnLRA |
-|| Metal Pulley threaded rod | During this process the wheels squeeze the balls and put them under intense pressure, thus forcing them into a circular tube which leads to a small opening. This soft, rubbery circular area is called a detent. When the ball is lodged in the detent it creates an airtight seal at the end of the tube. Simultaneously, a plastic flap falls over the entrance which causes pressure to mount |
-|| Fully threaded bolts. (Carriage bolts will work in a pinch) |Under pressure.Eventually air pressure pushing on the ball overpowers resistance from the detent. This causes the ball to shoot down the barrel and onto the court. When the pressure has been released the entrance flap is released and another ball is able to enter the tube. The process is repeated until all balls are depleted |
-|| Hex nuts
-|| Corner brace
-|| Wide nylon webbing
-|| Sewing machine thread
-|| Thick string or thin rope
-|| Wooden dowel,Wood screws
-|| Masking Tape
-|| Friction tape
-|| 16gauge galvanized steel wire
-|| Spray paint
-|| Tennis ball |
