@@ -39,7 +39,7 @@
 |||with a cone made up of a card board,the bottle is half filled with water and is connected to|
 |||bicycle pump.When air is pumped in the bottle due to pressure the water escapes out and the rocket gets launched| 
 
-CROSSBOW(ARROW'S LAUNCHER)
+## CROSSBOW(ARROW'S LAUNCHER)
 |SI.NO|Components or Parts used|Mechanism/working principle identified|Link|
 |-----|------------------------|--------------------------------------|----|
 |4|Stock|Crossbow is essentially a bow mounted on an elongated frame(called a tiller)with a built-in mechanism that|https://youtu.be/YU2X8x60-Po|
