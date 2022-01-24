@@ -8,3 +8,22 @@
 ||wire,|  
 ||four wheels(which is used to launch the plane)|
 ||LED lights or Laser
+
+| SL.No | Components | Mechanism | Links |
+| ----- | ---------- | --------- | ----- |
+| 1 | 10ft length of 2" PVC pipe |Wheel powered winners | https://youtu.be/43UVNi1CgFs |
+| 2 | Heavy duty bungee cord | The tennis ball launcher machines operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier | https://youtu.be/1ymscuq3jUA |
+| 3 | PVC pipe,straight couplers |An electric motor powered hopper is used to channel balls into the landing area | https://youtu.be/408YRZQnLRA |
+| 4 | Metal Pulley threaded rod | During this process the wheels squeeze the balls and put them under intense pressure, thus forcing them into a circular tube which leads to a small opening. This soft, rubbery circular area is called a detent. When the ball is lodged in the detent it creates an airtight seal at the end of the tube. Simultaneously, a plastic flap falls over the entrance which causes pressure to mount |
+| 5 | Fully threaded bolts. (Carriage bolts will work in a pinch) |Under pressure.Eventually air pressure pushing on the ball overpowers resistance from the detent. This causes the ball to shoot down the barrel and onto the court. When the pressure has been released the entrance flap is released and another ball is able to enter the tube. The process is repeated until all balls are depleted |
+| 6 | Hex nuts
+| 7 | Corner brace
+| 8 | Wide nylon webbing
+| 9 | Sewing machine thread
+| 10 | Thick string or thin rope
+| 11 | Wooden dowel,Wood screws
+| 12 | Masking Tape
+| 13 | Friction tape
+| 14 | 16gauge galvanized steel wire
+| 15 | Spray paint
+| 16 | Tennis ball |
