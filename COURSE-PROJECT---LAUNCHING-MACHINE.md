@@ -1,5 +1,4 @@
-# COURSE PROJECT - LAUNCHING MACHINE 
-## (1)TEAM INFORMATION 
+# TEAM INFORMATION 
 
 | Serial no. | Name of the members | Student Registration Number (SRN) | Email ID | Roll no. |
 | ---------- | ------------------- | --------------------------------- | -------- | -------- |
