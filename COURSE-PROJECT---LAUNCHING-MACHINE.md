@@ -1,4 +1,4 @@
-# TEAM INFORMATION 
+# 1. TEAM INFORMATION 
 
 | Serial no. | Name of the members | Student Registration Number (SRN) | Email ID | Roll no. |
 | ---------- | ------------------- | --------------------------------- | -------- | -------- |
